@@ -1,6 +1,6 @@
 <h1 align="center">Cherry-Ayala</h1>
 <p align="center">
-  <b>Full Stack Developer</b> | AI Integrations | Legacy Systems Modernization
+  <b>Full Stack Developer</b> | AI Integrations | Cloud Architecture
   <br>
   <i>Man on many missions.</i>
 </p>
